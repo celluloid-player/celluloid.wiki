@@ -25,7 +25,7 @@ Use an [input config file (`input.conf`)](https://github.com/mpv-player/mpv/blob
 Prefix the option name with `mpv-`. For example, passing `--mpv-vf=vflip` to
 Celluloid is equivalent to passing `--vf=vflip` to mpv.
 
-### How to I use loudness normalization?
+### How do I use loudness normalization?
 
 Use the [loudnorm](https://ffmpeg.org/ffmpeg-filters.html#loudnorm) filter. To
 enable the filter, add the following line to your mpv config file.
