@@ -38,6 +38,15 @@ There's also another filter called
 [dynaudnorm](https://ffmpeg.org/ffmpeg-filters.html#dynaudnorm) that can be used
 instead. Check ffmpeg's documentation for details.
 
+### Celluloid takes a long time to start
+
+During startup, Celluloid will attempt to load all hwdec interop contexts. This
+can take a long time on machines with multiple GPUs if any of them are in a low
+power state. You may be able to speed this up by disabling hwdec interop or
+choosing a specific backend using the
+[`gpu-hwdec-interop`](https://mpv.io/manual/stable/#options-gpu-hwdec-interop)
+option.
+
 ### Celluloid won't start when installed under nonstandard prefix
 
 If Celluloid is linked against GLib in a different prefix from the one it's
