@@ -1,20 +1,20 @@
 ### How do I use an mpv config file (`mpv.conf`)?
 
-1. Open the `Preferences` dialog (Ctrl + P).
+1. Open the `Preferences` dialog (Ctrl + ,).
 2. Switch to the `Config Files` tab.
 3. Check the `Load mpv configuration file` checkbox.
 4. Click on the `mpv configuration file` file chooser button and select your
    config file.
-5. Click the `Save` button.
+5. Click the close button.
 
 ### How do I use an input config file (`input.conf`)?
 
-1. Open the `Preferences` dialog (Ctrl + P).
+1. Open the `Preferences` dialog (Ctrl + ,).
 2. Switch to the `Config Files` tab.
 3. Check the `Load mpv input configuration file` checkbox.
 4. Click on the `mpv input configuration file` file chooser button and select
    your config file.
-5. Click the `Save` button.
+5. Click the close button.
 
 ### How do I configure key/mouse bindings?
 
